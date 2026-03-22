@@ -1,3 +1,1211 @@
 {
-  
+  "languages": [
+    {
+      "code": "af",
+      "variants": [
+        {
+          "code": "af_ZA",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/af_ZA.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/af_ZA.dic",
+          "sha256": {
+            "aff": "fdfcdd04d700fc4ac94be63930167fa942ee5ffb471b52a6f4e0c68362dd63d2",
+            "dic": "8d806f90146059ea18b49c2352d188bd27dcc571a06815794facaa176aa5a5de"
+          }
+        }
+      ]
+    },
+    {
+      "code": "an",
+      "variants": [
+        {
+          "code": "an_ES",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/an_ES.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/an_ES.dic",
+          "sha256": {
+            "aff": "c8c3a0b227b3085a8a7a7c6abc3d4c1075a3dd78b0d795635096d45c3bb7319b",
+            "dic": "75f3db6e45eb156adb0ee2ac44a9c9b85c94b4282b41db565db3b8ecc57305a9"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ar",
+      "variants": [
+        {
+          "code": "ar",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ar.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ar.dic",
+          "sha256": {
+            "aff": "cec30b8621001e49618feb05aec1984c5fcfbf7d2ec309901d5cbf66585217a3",
+            "dic": "2a3e5367f61c1583734db9d66734f5603e6be5c2d227cf5c5cd7e4ca586e34fe"
+          }
+        }
+      ]
+    },
+    {
+      "code": "as",
+      "variants": [
+        {
+          "code": "as_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/as_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/as_IN.dic",
+          "sha256": {
+            "aff": "f2670a0dc8f24b2da8f89f71914f820e7bed1dfd7dc3ec1a5e7a14d371eb1ee5",
+            "dic": "38d4ca36134a63b57766febc15f12e257eb5c0c33fbaac68e9c3312f8bf843fd"
+          }
+        }
+      ]
+    },
+    {
+      "code": "be",
+      "variants": [
+        {
+          "code": "be-official",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/be-official.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/be-official.dic",
+          "sha256": {
+            "aff": "0a7f8246a352e7eea61f88d44a200a277a8a5dd5b06f1d7725f16138d1b751c1",
+            "dic": "86237db80ddf5dc68d4319abed4de709a2096835042b332cf323207c13e869cd"
+          }
+        }
+      ]
+    },
+    {
+      "code": "bg",
+      "variants": [
+        {
+          "code": "bg_BG",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bg_BG.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bg_BG.dic",
+          "sha256": {
+            "aff": "cb6bfc56d6b1e70c812061086d7ec5ad6aaf6d35acd927a035f1cee0188ea477",
+            "dic": "416f956a6e8f607565113eafc8bd35a4a5720df28c100b20e023845868b963cb"
+          }
+        }
+      ]
+    },
+    {
+      "code": "bn",
+      "variants": [
+        {
+          "code": "bn_BD",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bn_BD.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bn_BD.dic",
+          "sha256": {
+            "aff": "6beeacefab0f691cb415c9ab8de227091a3be65510c3d8c0479513b261e61b97",
+            "dic": "cfc78b361861a726d22f0654d7c4e0b47f843c4a9e8b605c4c99e91ea683e116"
+          }
+        }
+      ]
+    },
+    {
+      "code": "bo",
+      "variants": [
+        {
+          "code": "bo",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bo.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bo.dic",
+          "sha256": {
+            "aff": "b1b4501d05bd269c1edb01d62e9d04536697ee22afadd2b2bc0d068a7bfaa5b4",
+            "dic": "92e2ed6d89627852befd08572a5d8241674614083ffa53b66418fd68b49c85b5"
+          }
+        }
+      ]
+    },
+    {
+      "code": "br",
+      "variants": [
+        {
+          "code": "br_FR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/br_FR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/br_FR.dic",
+          "sha256": {
+            "aff": "108c2d8ed86695497e60a0111013a69af4d18326722f61ec45ba041239919abe",
+            "dic": "2722fae5934b07e8994a108826b5ca9b9040cdfffc5a07c776b90f4d8b7560a4"
+          }
+        }
+      ]
+    },
+    {
+      "code": "bs",
+      "variants": [
+        {
+          "code": "bs_BA",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bs_BA.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/bs_BA.dic",
+          "sha256": {
+            "aff": "c25f10c556319c5725ae186e1cef767541214e272422b11fadc519e4c2487ff6",
+            "dic": "eb6778f2f311dbc71997fe790a28d26ea9d1183ef5579e6ec05f7f7141246cd6"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ca",
+      "variants": [
+        {
+          "code": "ca",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ca.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ca.dic",
+          "sha256": {
+            "aff": "abcca353b16af2d91be51d68899f47e5076a47489d08f696717fbac44074ddb8",
+            "dic": "4838bb46776f5d82a3823aa7abb17cd00b9dc0c301d1b6d002e1ab6558fa07ca"
+          }
+        },
+        {
+          "code": "ca-valencia",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ca-valencia.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ca-valencia.dic",
+          "sha256": {
+            "aff": "2e0b44b5dffd1b9b2f1af432f7db43f847f32e0103a91ba961e8652128dc9fad",
+            "dic": "8f65e295eac2ae5ef8ed6b4d584b1acde0d1d353cadde67aefe8dadd1632b47b"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ckb",
+      "variants": [
+        {
+          "code": "ckb",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ckb.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ckb.dic",
+          "sha256": {
+            "aff": "31cabc5b61b79b29847b05c13fb929d2677173eaec41abb94c3d1b6b5928eca9",
+            "dic": "74c1ae8253874861d78d68f4a2ce187cac1c6f7c6d14e5345df7eda419af5c8c"
+          }
+        }
+      ]
+    },
+    {
+      "code": "cs",
+      "variants": [
+        {
+          "code": "cs_CZ",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/cs_CZ.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/cs_CZ.dic",
+          "sha256": {
+            "aff": "7ecb20620ecd46ebd9c36f3f33e69dd4eda385cba5b2bb4e6bc396d910e297f7",
+            "dic": "d8e8c88c006fdae72dac8c85df11b0c99a773e05a4ab0fcbe92244876668ca74"
+          }
+        }
+      ]
+    },
+    {
+      "code": "da",
+      "variants": [
+        {
+          "code": "da_DK",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/da_DK.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/da_DK.dic",
+          "sha256": {
+            "aff": "1612ce121535dde3a70a223beedb4b4622319c326f7f1c157278733de879bc9a",
+            "dic": "cb9e277612cd54478d3c8a2ed5fa0633befc2a94e88facbfb838b1142d281977"
+          }
+        }
+      ]
+    },
+    {
+      "code": "de",
+      "variants": [
+        {
+          "code": "de_AT_frami",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/de_AT_frami.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/de_AT_frami.dic",
+          "sha256": {
+            "aff": "8b428f6215e36e145626e3d150cd0ffe273e1ad9a9ec0a1bbd31ee468ee39edc",
+            "dic": "d821e0a5a029b66df696c982a4cd55eb792139c33716ccbde364941db2448cbb"
+          }
+        },
+        {
+          "code": "de_CH_frami",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/de_CH_frami.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/de_CH_frami.dic",
+          "sha256": {
+            "aff": "d86884be4c3f07e5e08057884856feabf2872b4e2f90a587a11376082bc4126b",
+            "dic": "80a4df38cdc3e16d2f042f8eba4a99668ab9c075662e4262c62f8bba46c7bd16"
+          }
+        },
+        {
+          "code": "de_DE_frami",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/de_DE_frami.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/de_DE_frami.dic",
+          "sha256": {
+            "aff": "646bf3333ac69c23e9d794533ee5241d6f755c359e8fe10a648f87613743d594",
+            "dic": "4ca3c958b0e5545910999bc246f668840bf8ede3df8e5e6790d05edd5a586c38"
+          }
+        }
+      ]
+    },
+    {
+      "code": "el",
+      "variants": [
+        {
+          "code": "el_GR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/el_GR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/el_GR.dic",
+          "sha256": {
+            "aff": "868dfe13ad7d34251915a745e44d38542831463d56e60732ba3a5bc1dcca582a",
+            "dic": "e5b9b9c2cf05bbc59e03fe302b462dae85968f822f4fc219a8ed2879d6943720"
+          }
+        }
+      ]
+    },
+    {
+      "code": "en",
+      "variants": [
+        {
+          "code": "en_AU",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_AU.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_AU.dic",
+          "sha256": {
+            "aff": "e746c882dd6f303c2c46e7452804b9201115a6942cfeb15f18f8edf774d2e24e",
+            "dic": "aa07c46571f306b79fc1bc534357ed357af15687381b26f891ba66e8a2caed89"
+          }
+        },
+        {
+          "code": "en_CA",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_CA.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_CA.dic",
+          "sha256": {
+            "aff": "e746c882dd6f303c2c46e7452804b9201115a6942cfeb15f18f8edf774d2e24e",
+            "dic": "53096689870246a78fa408b1e7a8c49bc140bd466a84a384cfb509445fff7173"
+          }
+        },
+        {
+          "code": "en_GB",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_GB.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_GB.dic",
+          "sha256": {
+            "aff": "0fd6ed120ef28957847d98ba5149b117e27116cf81b5aa36208453f6755a36fd",
+            "dic": "04e90f34f5263bf26780e9c4a442e9ad16584e227af49ddd1b3b21b01df5b29c"
+          }
+        },
+        {
+          "code": "en_US",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_US.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_US.dic",
+          "sha256": {
+            "aff": "e746c882dd6f303c2c46e7452804b9201115a6942cfeb15f18f8edf774d2e24e",
+            "dic": "f0b1a234bd178bdd01875b2a392a9647f888b8fe879f79c52aae62c2759b3647"
+          }
+        },
+        {
+          "code": "en_ZA",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_ZA.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/en_ZA.dic",
+          "sha256": {
+            "aff": "5ddaf2bd123df16cbb887adf7dd835593200d0454703c461714886833c9ddec9",
+            "dic": "a438af6c6bfa9b25208d72c6ebf53507e178d6e6d285895e97870c36193433b1"
+          }
+        }
+      ]
+    },
+    {
+      "code": "eo",
+      "variants": [
+        {
+          "code": "eo",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/eo.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/eo.dic",
+          "sha256": {
+            "aff": "28d48b2d17c9fd20ae9924f14dc2832c8277c9d03715f939957e2c93bcd767b1",
+            "dic": "d3d8f84c7b5d6fcb348ce8c11b07c70e007c4b0075350d6bd796196419d42ac4"
+          }
+        }
+      ]
+    },
+    {
+      "code": "es",
+      "variants": [
+        {
+          "code": "es_AR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_AR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_AR.dic",
+          "sha256": {
+            "aff": "e9a96514295f8664db270d024c345700ccb9410a384eb71aec0fe5f0931d8c70",
+            "dic": "4fe3e193425bb3841ee218d36a9fc95d85b8daa8909363bdbba55a2f9f4e3d1d"
+          }
+        },
+        {
+          "code": "es_BO",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_BO.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_BO.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "c882b993a0ae83c94ab94c4b84a8f8300979e0e44fc4dceb2f15eaba521a30e7"
+          }
+        },
+        {
+          "code": "es_CL",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CL.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CL.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "e249a50ed9c9b939801bd2ba12099c9decb59217782c59fc65e7f72831b0b401"
+          }
+        },
+        {
+          "code": "es_CO",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CO.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CO.dic",
+          "sha256": {
+            "aff": "243d5dc50b68261dd10118799724beb95a6c19d4f9d6848ebfc977430bf2f8e2",
+            "dic": "10f5e38e1c6898194cd860c237b1569725f721eb5eb0705e3a7158c69652c226"
+          }
+        },
+        {
+          "code": "es_CR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CR.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "073b27663394a297eb1c896419b5b5518bd5b345acfe244d00968433ad9709bd"
+          }
+        },
+        {
+          "code": "es_CU",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CU.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_CU.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "3fc1bb0eeffdb99ec8851166453b8d32745da51e9d1036c689f2512dd22c887c"
+          }
+        },
+        {
+          "code": "es_DO",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_DO.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_DO.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "194293e1785b2a0ce9b8166cdc4164afebc1ef57db92305786b32350fcb13832"
+          }
+        },
+        {
+          "code": "es_EC",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_EC.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_EC.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "caeea1b6bb09c80ca1ff36c81a02ca868fe709f330ac4303806cbf1cd7a6bc0b"
+          }
+        },
+        {
+          "code": "es_ES",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_ES.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_ES.dic",
+          "sha256": {
+            "aff": "e73a9bf8e1383f4986a5dc9e2fbed49371c0c61f511c626d15586bd433c1cad9",
+            "dic": "6975dddec3d5d2c676069537bc67b4b5f786c65c5d4cf6703a82acf779ac9ec1"
+          }
+        },
+        {
+          "code": "es_GQ",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_GQ.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_GQ.dic",
+          "sha256": {
+            "aff": "674c5a4b4d39fd3b4452f045a4e6e0649db4a2ce23f5903df8c311e21f1a757c",
+            "dic": "967175eb16b2cccd8f1ed327098c279848840fff6fe0f729fcf614ec77c54380"
+          }
+        },
+        {
+          "code": "es_GT",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_GT.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_GT.dic",
+          "sha256": {
+            "aff": "2cdfcb8d86b70090b3f23f2fe2b6d9d6cfa5f76c803fa8229c674af2b87e6adc",
+            "dic": "f424e3546db88d36b38bbc735fd01126296a4f7500ca1368d7017fac561107e7"
+          }
+        },
+        {
+          "code": "es_HN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_HN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_HN.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "a1fa7c74a68cb4e7746bae221dd53a27467c320a1cdc2d712cf55926896ee28d"
+          }
+        },
+        {
+          "code": "es_MX",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_MX.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_MX.dic",
+          "sha256": {
+            "aff": "d966cb748e4a688ed75ec84b50c0835ac438e5325ee4fce703a093794f9cba7e",
+            "dic": "44ce35af220962c68f97962776639bef271f7d90a85ba924b539a36e33315f82"
+          }
+        },
+        {
+          "code": "es_NI",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_NI.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_NI.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "4d7ecc54d369aab904733e64729fffa42413412e14e6a27a32f7fbd56e9161b9"
+          }
+        },
+        {
+          "code": "es_PA",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PA.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PA.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "bd87e7e25b776d8fe96c4197360909b41d45289ec91c7c47eb000948c04a3ae2"
+          }
+        },
+        {
+          "code": "es_PE",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PE.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PE.dic",
+          "sha256": {
+            "aff": "d966cb748e4a688ed75ec84b50c0835ac438e5325ee4fce703a093794f9cba7e",
+            "dic": "1d810a0a319fee329000538cf4df76621bb71228172558b87490f8b9c19b9d75"
+          }
+        },
+        {
+          "code": "es_PH",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PH.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PH.dic",
+          "sha256": {
+            "aff": "674c5a4b4d39fd3b4452f045a4e6e0649db4a2ce23f5903df8c311e21f1a757c",
+            "dic": "ce05ef779b88e398b9949cb873ee3cf0827685884116d48250d157f50faeb9b3"
+          }
+        },
+        {
+          "code": "es_PR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PR.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "11e0815f41a25aac5d6871a13767b1c14a1c6ad5a7c40b359fc4c22f8297ff7f"
+          }
+        },
+        {
+          "code": "es_PY",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PY.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_PY.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "f9a18929f9e5234bc4aba83df1744351156932cb47b77b2ed3358c3170bb41ff"
+          }
+        },
+        {
+          "code": "es_SV",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_SV.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_SV.dic",
+          "sha256": {
+            "aff": "dc8213bb8fb08e51dd5869b348d873de23f89e3315656396ca3031fe1d7ffcea",
+            "dic": "3a015f4469046d37806bf374c4d88149cdf570f467a60732f50d736f23d9cac5"
+          }
+        },
+        {
+          "code": "es_US",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_US.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_US.dic",
+          "sha256": {
+            "aff": "674c5a4b4d39fd3b4452f045a4e6e0649db4a2ce23f5903df8c311e21f1a757c",
+            "dic": "d46932a5c0ec3881fdf265333df4de45a73de51741baedcb5bb54d37b03979c8"
+          }
+        },
+        {
+          "code": "es_UY",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_UY.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_UY.dic",
+          "sha256": {
+            "aff": "d7ace3a7ef1fdf6dc89701d37f109730c0bc19aeaeda0ecf59fc67a1c5c28232",
+            "dic": "9f05b75265a78bcd394993b7fee5f9f0e4031c41ce8915828c6fce8ee6579e13"
+          }
+        },
+        {
+          "code": "es_VE",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_VE.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/es_VE.dic",
+          "sha256": {
+            "aff": "d966cb748e4a688ed75ec84b50c0835ac438e5325ee4fce703a093794f9cba7e",
+            "dic": "57eb3aa695c24e1f8f469ac86367b952194c08ee25bc2b761ba4681686ccc723"
+          }
+        }
+      ]
+    },
+    {
+      "code": "et",
+      "variants": [
+        {
+          "code": "et_EE",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/et_EE.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/et_EE.dic",
+          "sha256": {
+            "aff": "2fa53b7853762ec8c63ffa14b2d96d23433e3f2c2d3d218ad7c2461673099f95",
+            "dic": "cd1378434aefeaa8a31f49369dbf71caf4e6340badb5c2cf7a55820933ed4f13"
+          }
+        }
+      ]
+    },
+    {
+      "code": "fa",
+      "variants": [
+        {
+          "code": "fa-IR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/fa-IR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/fa-IR.dic",
+          "sha256": {
+            "aff": "cf7cd88fa8658b9c1bae8196b34ee2ff52456f6ce7a44482c1f5063feb6d8768",
+            "dic": "314f31e059994f26e8016c834b14dfd10f74834b3f623a6040265b8f2a9dddab"
+          }
+        }
+      ]
+    },
+    {
+      "code": "fr",
+      "variants": [
+        {
+          "code": "fr",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/fr.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/fr.dic",
+          "sha256": {
+            "aff": "4730775ff4488c4a9aa4833393c8b2187126336eed766866300a58a75fe874f0",
+            "dic": "b99447ab2e655c1e4b64509cfd2e6c24821242bff1f971b49eac723e388a2d19"
+          }
+        }
+      ]
+    },
+    {
+      "code": "gd",
+      "variants": [
+        {
+          "code": "gd_GB",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gd_GB.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gd_GB.dic",
+          "sha256": {
+            "aff": "591010736488b114404561fa54b91fe050dfe112dc9889500f64d7d7f0c2021d",
+            "dic": "536b17f893b49eff073c99fc0d6fb645129a68d3baf70f447f7f3c33478f0fb0"
+          }
+        }
+      ]
+    },
+    {
+      "code": "gl",
+      "variants": [
+        {
+          "code": "gl_ES",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gl_ES.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gl_ES.dic",
+          "sha256": {
+            "aff": "76c848fc7704be8ea035926fb524b6379d572212f10eb8cb8e847e98442b2f3a",
+            "dic": "9c0b9128a73473fde3199e807a78252c39a3885db1d0db161a2b0fcd286c7a4b"
+          }
+        }
+      ]
+    },
+    {
+      "code": "gu",
+      "variants": [
+        {
+          "code": "gu_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gu_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gu_IN.dic",
+          "sha256": {
+            "aff": "79e7588cd644906e55b5cff8b78a47f285d94091f8d7d0e2855678caee4fdb26",
+            "dic": "6039093a92e927a1ff08b756bd5cb5a8ad50700254f6d07bb81d7f2ac50ac364"
+          }
+        }
+      ]
+    },
+    {
+      "code": "gug",
+      "variants": [
+        {
+          "code": "gug",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gug.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/gug.dic",
+          "sha256": {
+            "aff": "0efffa1630f5f6c2b018361131ea542874b410da5d6ac914f74c2fbaf7e4a8ff",
+            "dic": "b5fb898868ac74813b2cc157c01b10769c250806447bf120964269f5c74d2b00"
+          }
+        }
+      ]
+    },
+    {
+      "code": "he",
+      "variants": [
+        {
+          "code": "he_IL",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/he_IL.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/he_IL.dic",
+          "sha256": {
+            "aff": "6caf86b3a545be5614f135d33a48baa244a59aca43f051dda6173d5d9cbc7700",
+            "dic": "5f5331f90ed775bd527f6fb7ad1ead9a1b7d8ce46ad640c2387d9d1dc91d3058"
+          }
+        }
+      ]
+    },
+    {
+      "code": "hi",
+      "variants": [
+        {
+          "code": "hi_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/hi_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/hi_IN.dic",
+          "sha256": {
+            "aff": "3ab96772dc3d1cdbec4141798efb8b7a091b92c9acbeb5dfd3c4998a5c508302",
+            "dic": "1e01f962a02638ef73e3f8de3c44bfd854f7059d31c9fa96cff0b73a2840f9d9"
+          }
+        }
+      ]
+    },
+    {
+      "code": "hr",
+      "variants": [
+        {
+          "code": "hr_HR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/hr_HR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/hr_HR.dic",
+          "sha256": {
+            "aff": "b33461b41ec30851f901af70dc44a2be6d3ad90196ff2d5b01e60695d8182465",
+            "dic": "9c517653968a69389ee240b658b12c9db3ea00ce5415086ab76ade5a725e469d"
+          }
+        }
+      ]
+    },
+    {
+      "code": "hu",
+      "variants": [
+        {
+          "code": "hu_HU",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/hu_HU.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/hu_HU.dic",
+          "sha256": {
+            "aff": "f3a2748dd535cfde2142ab17d0f7f8e4787b03fb25a60829c69ac8d493db4802",
+            "dic": "97293d670ad4a3b8e7eebef7e25c6e8e939b914c64b6b4672b2bf416b768f990"
+          }
+        }
+      ]
+    },
+    {
+      "code": "id",
+      "variants": [
+        {
+          "code": "id_ID",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/id_ID.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/id_ID.dic",
+          "sha256": {
+            "aff": "c625d5b237a489c452cf1f9c666600103e8093667dff89e7030a24217995dc79",
+            "dic": "775ff17a52801f3d2ee80120952fb44cc9bac6c3cf61740de775e439851a5803"
+          }
+        }
+      ]
+    },
+    {
+      "code": "is",
+      "variants": [
+        {
+          "code": "is",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/is.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/is.dic",
+          "sha256": {
+            "aff": "0168050c64a369c55b5aeb61f9dfe484d2aa7512d78bb3fa36779ea24b467c50",
+            "dic": "8447594fd7eb1d6d43725c4ca49b00d3f00c4c4f3ac2f2b6dfe3f56eb211d280"
+          }
+        }
+      ]
+    },
+    {
+      "code": "it",
+      "variants": [
+        {
+          "code": "it_IT",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/it_IT.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/it_IT.dic",
+          "sha256": {
+            "aff": "951afaa19272f13555b8823e8bcf9ccf78f8fe1a07835bdfb912ab3e4d537c2b",
+            "dic": "bae1e3501dcd2a923669592493b3fde6c02aae7c7aab83bf5e5b49077e73dd64"
+          }
+        }
+      ]
+    },
+    {
+      "code": "kmr",
+      "variants": [
+        {
+          "code": "kmr_Latn",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/kmr_Latn.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/kmr_Latn.dic",
+          "sha256": {
+            "aff": "b44ac28cf8d347dd1c4969f6960a1238782f7450ea8a8987c1c1d2ffad363f4b",
+            "dic": "320690aec9deacca4f2cbb00ab661aebb1b188d3d1613f32aaca68b0dc23af91"
+          }
+        }
+      ]
+    },
+    {
+      "code": "kn",
+      "variants": [
+        {
+          "code": "kn_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/kn_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/kn_IN.dic",
+          "sha256": {
+            "aff": "fb798ef1d1a23718694c03793fd5b74cfc41c2009f242f0394d8764501d0935a",
+            "dic": "9c02e401a4aa26bec76bca045af4a58d322c371a4267e8f1b062450001b29f51"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ko",
+      "variants": [
+        {
+          "code": "ko_KR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ko_KR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ko_KR.dic",
+          "sha256": {
+            "aff": "43a984d8f1e2309490b69cfde31832d217a0b31164c67661e293efc096083688",
+            "dic": "14117a72811ed6a083ed374ceb728b0846a689da6f4dbfe0a84d3b3bce124e80"
+          }
+        }
+      ]
+    },
+    {
+      "code": "lo",
+      "variants": [
+        {
+          "code": "lo_LA",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/lo_LA.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/lo_LA.dic",
+          "sha256": {
+            "aff": "7f6d7c55043d4b09d0a4380720847457b7954048bf1dac70512593006bae8c37",
+            "dic": "766af9e9e114e70702bb9c1491b9057f7ae9f9eaa9745288d4a93aa702e7e018"
+          }
+        }
+      ]
+    },
+    {
+      "code": "lt",
+      "variants": [
+        {
+          "code": "lt",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/lt.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/lt.dic",
+          "sha256": {
+            "aff": "01ec7b4edc369f696c39918aa9b33e5e738005983f3a76ce4817af2ed361b060",
+            "dic": "1714f38f7b80f35799ab6abb8ff4a40fa1de805e1adc1d4d30c0b5a179887469"
+          }
+        }
+      ]
+    },
+    {
+      "code": "lv",
+      "variants": [
+        {
+          "code": "lv_LV",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/lv_LV.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/lv_LV.dic",
+          "sha256": {
+            "aff": "a11f646c6905d6c96f3218ada4a6cf84129c9e6169720ac1a17f1707940a2890",
+            "dic": "bf7d054e28bc5e44df19410f3ed9d5fd8d6a4d8c051676650388c4e8d65c3148"
+          }
+        }
+      ]
+    },
+    {
+      "code": "mn",
+      "variants": [
+        {
+          "code": "mn_MN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/mn_MN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/mn_MN.dic",
+          "sha256": {
+            "aff": "021a735d5a052c138bbeca210cc9d36355dcf0863a499de0be960d2387976db1",
+            "dic": "312f8b6f7278220f169df42e15fcc95767e6be61c82fadd918534cbd8711e019"
+          }
+        }
+      ]
+    },
+    {
+      "code": "mr",
+      "variants": [
+        {
+          "code": "mr_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/mr_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/mr_IN.dic",
+          "sha256": {
+            "aff": "f870dde7dc0e50b15467b159c3c4c893c339936f1aa3642a4ab3303a13510ed9",
+            "dic": "fe1112d88208b928dc2cca76f18bc3161b99c67b483778ed67fe5877461eb25a"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ne",
+      "variants": [
+        {
+          "code": "ne_NP",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ne_NP.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ne_NP.dic",
+          "sha256": {
+            "aff": "ab53d76a82da5229d484ce0d4c892f6c1ffba5fddeb7bac73685cbf590ae130d",
+            "dic": "f3e8877d0f7f12c3ab7ef812388a77c20a9fcd3f8cc24d973709ec517150598d"
+          }
+        }
+      ]
+    },
+    {
+      "code": "nl",
+      "variants": [
+        {
+          "code": "nl_NL",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/nl_NL.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/nl_NL.dic",
+          "sha256": {
+            "aff": "0ee9233fe1c5785f9a803a05ac882e8363ac785c06fbd455af88ce0c0a57324b",
+            "dic": "24782020d0d0bd465270027f51443b752f8ddaecf7c612a225e8668e1746aa24"
+          }
+        }
+      ]
+    },
+    {
+      "code": "no",
+      "variants": [
+        {
+          "code": "nb_NO",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/nb_NO.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/nb_NO.dic",
+          "sha256": {
+            "aff": "68265c84eebd06d77031947c6c3e49de4c1e211cfcfed675f8d8dc63517df096",
+            "dic": "b06ec5e56356d97165109abe914f162f1350ebebadfc5f89c2207b6e676c2316"
+          }
+        },
+        {
+          "code": "nn_NO",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/nn_NO.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/nn_NO.dic",
+          "sha256": {
+            "aff": "462705808519ff8f16a91ad8b21001b3e8a5c1cb21747777a91a9877fc2dfdae",
+            "dic": "a2853488ad8696c817a642dafe666d8d7286e8b7bfcbae606d126b61311236ee"
+          }
+        }
+      ]
+    },
+    {
+      "code": "oc",
+      "variants": [
+        {
+          "code": "oc_FR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/oc_FR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/oc_FR.dic",
+          "sha256": {
+            "aff": "db43c5918b7e71ffc6e8ab1cd6e5951adbede6cffdbfc3ea9e8c67356edb17d1",
+            "dic": "b92d24a16fcd4e38a2899a9f1e4ed40afa7384b21101530cbc6269f094261cf3"
+          }
+        }
+      ]
+    },
+    {
+      "code": "or",
+      "variants": [
+        {
+          "code": "or_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/or_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/or_IN.dic",
+          "sha256": {
+            "aff": "cfe4f1e6052b6f10c37d3970149fda735eac10832f9f617939d40bbcfacb82c3",
+            "dic": "acb203a3153189edd4eec89f0d9bdf7929fdd8fa90c53aaba0031366f0579130"
+          }
+        }
+      ]
+    },
+    {
+      "code": "pa",
+      "variants": [
+        {
+          "code": "pa_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pa_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pa_IN.dic",
+          "sha256": {
+            "aff": "fff90e3f46c11a50f887df1beb815eab9687bea2c67ceef9bb21d5151bea11b7",
+            "dic": "d164c74799990d6142e5976f88d6a57016f5e2609eef0fa36d2711093ffffc25"
+          }
+        }
+      ]
+    },
+    {
+      "code": "pl",
+      "variants": [
+        {
+          "code": "pl_PL",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pl_PL.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pl_PL.dic",
+          "sha256": {
+            "aff": "7c37b9bde78054e43365b488a13859094c88bc66664b5b7a7bb073626454b38e",
+            "dic": "215fd73aa47b11e7fdd2e4d655e9fe37be4acdae16ff833badcfdfce79110aad"
+          }
+        }
+      ]
+    },
+    {
+      "code": "pt",
+      "variants": [
+        {
+          "code": "pt_BR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pt_BR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pt_BR.dic",
+          "sha256": {
+            "aff": "21d8ad2a769a60e17e2b5ea4ef11d4d593a58b9e2a82d642ef82d6a4c5523865",
+            "dic": "a38bfb26b68ece2834e79fe83e48d5792652970ace12db89d1b9674bf9933183"
+          }
+        },
+        {
+          "code": "pt_PT",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pt_PT.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/pt_PT.dic",
+          "sha256": {
+            "aff": "975a209fcc892cb382fa5f34a28c391a39668661ce373ae071287809c5fcae24",
+            "dic": "e29ba2d7aa8a2ad43e9cb46ac6473064b661545c87002aea90e18899d98d3cc9"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ro",
+      "variants": [
+        {
+          "code": "ro_RO",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ro_RO.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ro_RO.dic",
+          "sha256": {
+            "aff": "b1e0558a367f8ace1641fbc1cdce0246f89ee9279e457bc81b519f36c8089ee8",
+            "dic": "618435dc96dd21494a9d5c0df4a42ae0fe7997a849f381768e41ae7e15d85b85"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ru",
+      "variants": [
+        {
+          "code": "ru_RU",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ru_RU.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ru_RU.dic",
+          "sha256": {
+            "aff": "38ce7d4af78e211e9bafe4bf7e3d6a2c420591136cb738ec6648f8fdf6524cd7",
+            "dic": "f6047416a0204adbecf3a451b874ec8a97ee37e2cbc714466ef04d8dbcc0d6fc"
+          }
+        }
+      ]
+    },
+    {
+      "code": "sa",
+      "variants": [
+        {
+          "code": "sa_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sa_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sa_IN.dic",
+          "sha256": {
+            "aff": "fd3ebb54bb62f4bd26fc2487cd14dbd88055043c28c815ee3d746159c4e5157e",
+            "dic": "3d32db3b53c46d1fb93e1441ec8118b4d172bfe63dca38ab6cfee98aa79a593d"
+          }
+        }
+      ]
+    },
+    {
+      "code": "si",
+      "variants": [
+        {
+          "code": "si_LK",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/si_LK.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/si_LK.dic",
+          "sha256": {
+            "aff": "d188ccc49f06ce50ccb80ab9f3d08808dfb5caeb039c09cde55c8664ca6d8643",
+            "dic": "d6ce8cef2bbf184459bb3073d2ddc246afa914efaf8fc438b32e8d7724abfcfd"
+          }
+        }
+      ]
+    },
+    {
+      "code": "sk",
+      "variants": [
+        {
+          "code": "sk_SK",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sk_SK.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sk_SK.dic",
+          "sha256": {
+            "aff": "af67bbe8ea9dea74968ec01acd266b3f74177ca087ee6eb7898c576e0aef7a3d",
+            "dic": "3e3dbd5c6af8431a3a47652c69692f3f86d0cd82deb4418e49a057a33ef56063"
+          }
+        }
+      ]
+    },
+    {
+      "code": "sl",
+      "variants": [
+        {
+          "code": "sl_SI",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sl_SI.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sl_SI.dic",
+          "sha256": {
+            "aff": "3cb3e84824959928c8004e07b37b9d2bcb84176095f514e134f006dbb14a0beb",
+            "dic": "e157aabf1a20d21f639d04cf79f019ff1a3eb623c6780a726ffa4293787fa0ab"
+          }
+        }
+      ]
+    },
+    {
+      "code": "sq",
+      "variants": [
+        {
+          "code": "sq_AL",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sq_AL.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sq_AL.dic",
+          "sha256": {
+            "aff": "d20b6a23431d28fe6d4e6327eedf846dbed1c3ffbb9574fdcfed4ec308422010",
+            "dic": "8fba63fcf7320910803739cc2f0475224a7e8f38f696963d0968e6122a7c0343"
+          }
+        }
+      ]
+    },
+    {
+      "code": "sr",
+      "variants": [
+        {
+          "code": "sr",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sr.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sr.dic",
+          "sha256": {
+            "aff": "068bd94a48136ceb577a5a794097024af6ab7fbd82a6f75cad0531cc3bb92e0a",
+            "dic": "48f4590eb63c2337a53c5a3b89b9071a80ee0d13d786c639a66744ce53803c20"
+          }
+        },
+        {
+          "code": "sr-Latn",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sr-Latn.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sr-Latn.dic",
+          "sha256": {
+            "aff": "38b99cae0005ff20b015d829580a0f3533ffabc1f889a54144a74e90069548e6",
+            "dic": "f51950195e5bd0aaf155d3488517d4dbc4c8fbc772ecbafbf9131e69a257b1ff"
+          }
+        }
+      ]
+    },
+    {
+      "code": "sv",
+      "variants": [
+        {
+          "code": "sv_FI",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sv_FI.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sv_FI.dic",
+          "sha256": {
+            "aff": "cf50fb4860a4b839011e08c580459bb45fe018ca5a4e1c3b80ac69d9e47d31a8",
+            "dic": "59b1b5c61f46a01633862e2c2ed6a2927481205bf801eeceaa4dfe7c0a47d8ba"
+          }
+        },
+        {
+          "code": "sv_SE",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sv_SE.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sv_SE.dic",
+          "sha256": {
+            "aff": "b721c9d44bee912feb182b601a1bc2ae3e7dffef660f4130cf2751867488a9dd",
+            "dic": "8bf485a6b0be30bd901d7acbdc1a8ee9c70471885b476f2e42eeba6fe2959bee"
+          }
+        }
+      ]
+    },
+    {
+      "code": "sw",
+      "variants": [
+        {
+          "code": "sw_TZ",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sw_TZ.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/sw_TZ.dic",
+          "sha256": {
+            "aff": "1626aaf2b428ebcc6112abe742e95d4ebcc6576af65fad3ba2d32ddb403f3049",
+            "dic": "e17d7c89fc5479198692d73aef8c23edd20d441347311a79befd67f79be62c28"
+          }
+        }
+      ]
+    },
+    {
+      "code": "ta",
+      "variants": [
+        {
+          "code": "ta_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ta_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/ta_IN.dic",
+          "sha256": {
+            "aff": "e05c53e643a141efc1e9c00c5f6532a6fd8ac547b998e1347aa8aea5817f2e15",
+            "dic": "4c079bde24d3232d4195e78bd33bbe5fcb887ceb6363065574cec048d04bc756"
+          }
+        }
+      ]
+    },
+    {
+      "code": "te",
+      "variants": [
+        {
+          "code": "te_IN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/te_IN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/te_IN.dic",
+          "sha256": {
+            "aff": "24883e46a03ebb381f40ce2c0ae59c30c6e3e14808de224c0005935bf3565b1e",
+            "dic": "d8f2eb5301199b1e8874545c9ffc5058fc1d2cc76ea1fdf0765338501906b719"
+          }
+        }
+      ]
+    },
+    {
+      "code": "th",
+      "variants": [
+        {
+          "code": "th_TH",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/th_TH.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/th_TH.dic",
+          "sha256": {
+            "aff": "a99ba46a0899a9155cd0d4f7f823ef9f5686281220ae2eb355c8b576d166e243",
+            "dic": "42e9f145eb6744a3a24c498e143229a7ce7fb2cb67c8e8e94b42fde808dbf28f"
+          }
+        }
+      ]
+    },
+    {
+      "code": "tr",
+      "variants": [
+        {
+          "code": "tr_TR",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/tr_TR.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/tr_TR.dic",
+          "sha256": {
+            "aff": "a04a227b2ee45574000b876a1afa982e3436d49ebb97a7a796ddc5ec0cc8191b",
+            "dic": "48e5352c5770956b24f355265aef7649b25bcb4d933c0b254ea8b419c241f4bd"
+          }
+        }
+      ]
+    },
+    {
+      "code": "uk",
+      "variants": [
+        {
+          "code": "uk_UA",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/uk_UA.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/uk_UA.dic",
+          "sha256": {
+            "aff": "2219dd15e9802adebc45722c60943b1472640260491af38dd3e43b07e75585e6",
+            "dic": "2e5a9e67be63bdb089b3459addb5d71113319d13768e277bcae20f3cc1ad5a93"
+          }
+        }
+      ]
+    },
+    {
+      "code": "vi",
+      "variants": [
+        {
+          "code": "vi_VN",
+          "aff": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/vi_VN.aff",
+          "dic": "https://github.com/MikazuAmane/Noctelle-LanguagePacks/releases/download/V1/vi_VN.dic",
+          "sha256": {
+            "aff": "b58b31ba3cfbf1c5a3730f2cceb8652604180770020f291d2cf6c6fecc9721f4",
+            "dic": "21d59c8385d2ac8d708bc5dfe83b62753d7769a8b2c9c38d319ce5c57bfba0c7"
+          }
+        }
+      ]
+    }
+  ]
 }
